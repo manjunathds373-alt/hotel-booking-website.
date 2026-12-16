@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find and book comfortable stays with StayFinder.">
+  <title>StayFinder | Find your perfect stay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="StayFinder home"><span class="brand-mark">S</span> stayfinder</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#stays">Explore stays</a>
+      <a href="#why-us">Why StayFinder</a>
+      <a href="#footer">Contact</a>
+    </nav>
+    <a class="host-link" href="#stays">Find a stay <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">YOUR NEXT GETAWAY STARTS HERE</p>
+        <h1>Find a place<br>to <em>feel at home.</em></h1>
+        <p class="hero-copy">Discover welcoming stays, beautiful spaces, and memorable moments.</p>
+      </div>
+      <form class="search-panel" id="search-form">
+        <label class="search-field">
+          <span>DESTINATION</span>
+          <input id="destination" type="text" placeholder="Where are you going?" autocomplete="off">
+        </label>
+        <label class="search-field">
+          <span>CHECK IN</span>
+          <input id="checkin" type="date" required>
+        </label>
+        <label class="search-field">
+          <span>CHECK OUT</span>
+          <input id="checkout" type="date" required>
+        </label>
+        <label class="search-field guests-field">
+          <span>GUESTS</span>
+          <select id="guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5+ guests</option></select>
+        </label>
+        <button class="search-button" type="submit">Search stays <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+
+    <section class="section stays-section" id="stays">
+      <div class="section-heading">
+        <div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Popular places to stay</h2><p class="section-subtitle">A few guest favourites to inspire your next trip.</p></div>
+        <span class="result-count" id="result-count">6 stays</span>
+      </div>
+      <div class="filter-row" aria-label="Filter stays">
+        <button class="filter-chip active" data-filter="All">All stays</button>
+        <button class="filter-chip" data-filter="Beach">Beach</button>
+        <button class="filter-chip" data-filter="City">City</button>
+        <button class="filter-chip" data-filter="Nature">Nature</button>
+        <button class="filter-chip" data-filter="Luxury">Luxury</button>
+      </div>
+      <div class="hotel-grid" id="hotel-grid">
+        <article class="hotel-card" data-category="Beach" data-location="goa">
+          <div class="hotel-image image-goa"><span class="image-tag">GUEST FAVOURITE</span><button class="heart" aria-label="Save Seabreeze Retreat" aria-pressed="false">♡</button></div>
+          <div class="hotel-info"><div class="hotel-title"><h3>Seabreeze Retreat</h3><span>★ 4.9</span></div><p>Goa, India · Beachfront</p><div class="hotel-bottom"><strong>₹4,500 <small>/ night</small></strong><button class="text-button book-button" data-hotel="Seabreeze Retreat" data-price="4500">View stay ↗</button></div></div>
+        </article>
+        <article class="hotel-card" data-category="City" data-location="bengaluru bangalore">
+          <div class="hotel-image image-city"><button class="heart" aria-label="Save The Urban Nest" aria-pressed="false">♡</button></div>
+          <div class="hotel-info"><div class="hotel-title"><h3>The Urban Nest</h3><span>★ 4.8</span></div><p>Bengaluru, India · City centre</p><div class="hotel-bottom"><strong>₹3,200 <small>/ night</small></strong><button class="text-button book-button" data-hotel="The Urban Nest" data-price="3200">View stay ↗</button></div></div>
+        </article>
+        <article class="hotel-card" data-category="Nature" data-location="coorg kodagu">
+          <div class="hotel-image image-coorg"><span class="image-tag">NATURE ESCAPE</span><button class="heart" aria-label="Save Misty Hills Cottage" aria-pressed="false">♡</button></div>
+          <div class="hotel-info"><div class="hotel-title"><h3>Misty Hills Cottage</h3><span>★ 4.9</span></div><p>Coorg, India · Mountain view</p><div class="hotel-bottom"><strong>₹5,100 <small>/ night</small></strong><button class="text-button book-button" data-hotel="Misty Hills Cottage" data-price="5100">View stay ↗</button></div></div>
+        </article>
+        <article class="hotel-card" data-category="Luxury" data-location="jaipur">
+          <div class="hotel-image image-jaipur"><button class="heart" aria-label="Save Royal Courtyard" aria-pressed="false">♡</button></div>
+          <div class="hotel-info"><div class="hotel-title"><h3>Royal Courtyard</h3><span>★ 4.7</span></div><p>Jaipur, India · Heritage</p><div class="hotel-bottom"><strong>₹6,800 <small>/ night</small></strong><button class="text-button book-button" data-hotel="Royal Courtyard" data-price="6800">View stay ↗</button></div></div>
+        </article>
+        <article class="hotel-card" data-category="Beach" data-location="varkala kerala">
+          <div class="hotel-image image-varkala"><button class="heart" aria-label="Save Ocean Pearl" aria-pressed="false">♡</button></div>
+          <div class="hotel-info"><div class="hotel-title"><h3>Ocean Pearl</h3><span>★ 4.8</span></div><p>Varkala, India · Sea view</p><div class="hotel-bottom"><strong>₹3,900 <small>/ night</small></strong><button class="text-button book-button" data-hotel="Ocean Pearl" data-price="3900">View stay ↗</button></div></div>
+        </article>
+        <article class="hotel-card" data-category="Nature" data-location="wayanad kerala">
+          <div class="hotel-image image-forest"><button class="heart" aria-label="Save Forest Hideaway" aria-pressed="false">♡</button></div>
+          <div class="hotel-info"><div class="hotel-title"><h3>Forest Hideaway</h3><span>★ 4.9</span></div><p>Wayanad, India · Forest stay</p><div class="hotel-bottom"><strong>₹4,700 <small>/ night</small></strong><button class="text-button book-button" data-hotel="Forest Hideaway" data-price="4700">View stay ↗</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No stays match that search. Try another destination or filter.</p>
+    </section>
+
+    <section class="why-section" id="why-us">
+      <div class="why-intro"><p class="eyebrow light">THE STAYFINDER DIFFERENCE</p><h2>Travel well.<br><em>Feel good.</em></h2></div>
+      <div class="benefit"><span>01</span><h3>Thoughtful stays</h3><p>Discover places selected for comfort, character, and location.</p></div>
+      <div class="benefit"><span>02</span><h3>Simple planning</h3><p>Compare options and organise your trip in one easy place.</p></div>
+      <div class="benefit"><span>03</span><h3>Clear pricing</h3><p>See the nightly price upfront before you make a booking request.</p></div>
+    </section>
+  </main>
+
+  <footer id="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">S</span> stayfinder</a><p>Find your place. Make your memories.</p><span>© 2026 StayFinder · Student project demo</span></footer>
+
+  <dialog id="booking-dialog" class="booking-dialog">
+    <button class="dialog-close" id="close-dialog" aria-label="Close">×</button>
+    <p class="eyebrow">BOOKING REQUEST</p>
+    <h2 id="dialog-hotel">Your stay</h2>
+    <p class="dialog-note">Review your details below. This demo shows a confirmation on this device; it does not process payments or contact a hotel.</p>
+    <form id="booking-form">
+      <label>Your name<input id="guest-name" type="text" placeholder="Enter your name" required></label>
+      <label>Email address<input id="guest-email" type="email" placeholder="you@example.com" required></label>
+      <div class="booking-summary" id="booking-summary"></div>
+      <button class="search-button full-button" type="submit">Confirm demo request</button>
+    </form>
+    <p class="success-message" id="success-message" hidden></p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
